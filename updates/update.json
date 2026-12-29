@@ -1,7 +1,7 @@
 {
- "version": "0.5.0",
+ "version": "0.6.0",
  "minShell": "0.3.0",
- "notes": "New main menu, ten maps with longer levels, three jumpscares, films for every gift, Tureco the dog, saves, nuke, your own sounds and player keys.",
- "file": "Cosmic-Launcher-0.5.0.cosmicupdate",
- "sha256": "40af83568a17fcf8703ca6d2b2c01cfaa641a0af022035fa92935e3d113adf71"
+ "notes": "Reset, save and punches rebuilt. Gifts land on the first tap. Diesel, new machines, longer courses, levels down to -50, HUD editor, new clothes and faces. The nuke is gone.",
+ "file": "Cosmic-Launcher-0.6.0.cosmicupdate",
+ "sha256": "8f2dc1e74dd61ed445e850e8e738a22a6781433490f509447ac0e8d9a1b1b3de"
 }
