@@ -1,7 +1,7 @@
 {
- "version": "0.8.0",
+ "version": "0.9.0",
  "minShell": "0.3.0",
- "notes": "Much smoother: matches your screen's refresh rate. Clearer, sharper graphics. Change the whole HUD: 8 looks, or a type, style, colour and font for each piece, in a small editor. VSync on or off. The admin list says why a friend is still waiting.",
- "file": "Cosmic-Launcher-0.8.0.cosmicupdate",
- "sha256": "04bead31abdb22024bce8d0d5a41647b00e40ea49502bc73f849154ee672c6af"
+ "notes": "New launcher look with profile, locker, match history and tutorial. New gift action: Instant reset. Punches throw you into the sky. Gift signs are gone from the screen. On the tower El Silbón stands on the boards, and he scares you once.",
+ "file": "Cosmic-Launcher-0.9.0.cosmicupdate",
+ "sha256": "68873b56d7fbc59213381d48fcafb35c0a58d98576fe1582038b9936a89ef08b"
 }
