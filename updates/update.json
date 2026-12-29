@@ -1,7 +1,7 @@
 {
- "version": "0.6.3",
+ "version": "0.6.4",
  "minShell": "0.3.0",
- "notes": "Every gift stacks now, a brand new Tureco with real fur, and you can save the characters you make.",
- "file": "Cosmic-Launcher-0.6.3.cosmicupdate",
- "sha256": "d8bb14a62cb88f7b0d8828e59d00f4e602421c48cc2936c52b3305f175ad9bb3"
+ "notes": "Every gift stacks now, a brand new Tureco with real fur, saved characters, and keys can be turned off from the admin page.",
+ "file": "Cosmic-Launcher-0.6.4.cosmicupdate",
+ "sha256": "ceb30bd450b6240cb772ed0f6db6a203a90cfc3ac30b7044cea92743fce67d51"
 }
