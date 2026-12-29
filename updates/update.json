@@ -1,7 +1,7 @@
 {
- "version": "0.4.0",
+ "version": "0.5.0",
  "minShell": "0.3.0",
- "notes": "New launcher look. Harder levels with no checkpoints. El Silbon jumpscares you when you fall. All TikTok gifts with their real icons. Your TikTok picture in the launcher. It stays open while you play, and settings you change in the game are kept.",
- "file": "Cosmic-Launcher-0.4.0.cosmicupdate",
- "sha256": "0c24d652d0ec178520c8559fee59c11d9633f8ceb338f4c8ef3cb0b24f058c2e"
+ "notes": "New main menu, ten maps with longer levels, three jumpscares, films for every gift, Tureco the dog, saves, nuke, your own sounds and player keys.",
+ "file": "Cosmic-Launcher-0.5.0.cosmicupdate",
+ "sha256": "40af83568a17fcf8703ca6d2b2c01cfaa641a0af022035fa92935e3d113adf71"
 }
