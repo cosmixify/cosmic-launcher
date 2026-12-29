@@ -1,7 +1,7 @@
 {
- "version": "0.7.1",
+ "version": "0.8.0",
  "minShell": "0.3.0",
- "notes": "Admin list: let a friend see who is online and make keys.",
- "file": "Cosmic-Launcher-0.7.1.cosmicupdate",
- "sha256": "809dfaf646a8466df26143210a7958ff78a158265b774d4dab709d35c632b60e"
+ "notes": "Much smoother: matches your screen's refresh rate. Clearer, sharper graphics. Change the whole HUD: 8 looks, or a type, style, colour and font for each piece, in a small editor. VSync on or off. The admin list says why a friend is still waiting.",
+ "file": "Cosmic-Launcher-0.8.0.cosmicupdate",
+ "sha256": "04bead31abdb22024bce8d0d5a41647b00e40ea49502bc73f849154ee672c6af"
 }
