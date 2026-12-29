@@ -1,7 +1,7 @@
 {
- "version": "0.6.2",
+ "version": "0.6.3",
  "minShell": "0.3.0",
- "notes": "Scarier face you can always see, he swims to you in the water, louder whistle, combos, clean picture with no filter, new shoes, recent gifts on Home, and the HUD no longer disappears.",
- "file": "Cosmic-Launcher-0.6.2.cosmicupdate",
- "sha256": "6e3efa90b5cacf27395ce6ce6c4bb90d34bbc3db0cf4a7929ff843641f9e8941"
+ "notes": "Every gift stacks now, a brand new Tureco with real fur, and you can save the characters you make.",
+ "file": "Cosmic-Launcher-0.6.3.cosmicupdate",
+ "sha256": "d8bb14a62cb88f7b0d8828e59d00f4e602421c48cc2936c52b3305f175ad9bb3"
 }
