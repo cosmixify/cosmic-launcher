@@ -1,7 +1,7 @@
 {
- "version": "0.6.1",
+ "version": "0.6.2",
  "minShell": "0.3.0",
- "notes": "The save countdown always shows your save gift. Punches and diesel step aside for big moments. The wheel of levels rolls random numbers.",
- "file": "Cosmic-Launcher-0.6.1.cosmicupdate",
- "sha256": "14845587c9cee2809f5ed254d9733aa184805df103028a322195acb3885e1f3f"
+ "notes": "Scarier face you can always see, he swims to you in the water, louder whistle, combos, clean picture with no filter, new shoes, recent gifts on Home, and the HUD no longer disappears.",
+ "file": "Cosmic-Launcher-0.6.2.cosmicupdate",
+ "sha256": "6e3efa90b5cacf27395ce6ce6c4bb90d34bbc3db0cf4a7929ff843641f9e8941"
 }
