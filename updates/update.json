@@ -1,7 +1,7 @@
 {
- "version": "0.7.0",
+ "version": "0.7.1",
  "minShell": "0.3.0",
- "notes": "New graphics on every map, a new El Silbón who stays in sight and climbs the tower, new scenes, and his own signs for gifts, punches and diesel.",
- "file": "Cosmic-Launcher-0.7.0.cosmicupdate",
- "sha256": "1294f7457e4c014e135d2bcce57c38066cd197534d4bcae7b303e631892c91ed"
+ "notes": "Admin list: let a friend see who is online and make keys.",
+ "file": "Cosmic-Launcher-0.7.1.cosmicupdate",
+ "sha256": "809dfaf646a8466df26143210a7958ff78a158265b774d4dab709d35c632b60e"
 }
