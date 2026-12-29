@@ -1,7 +1,7 @@
 {
- "version": "0.6.0",
+ "version": "0.6.1",
  "minShell": "0.3.0",
- "notes": "Reset, save and punches rebuilt. Gifts land on the first tap. Diesel, new machines, longer courses, levels down to -50, HUD editor, new clothes and faces. The nuke is gone.",
- "file": "Cosmic-Launcher-0.6.0.cosmicupdate",
- "sha256": "8f2dc1e74dd61ed445e850e8e738a22a6781433490f509447ac0e8d9a1b1b3de"
+ "notes": "The save countdown always shows your save gift. Punches and diesel step aside for big moments. The wheel of levels rolls random numbers.",
+ "file": "Cosmic-Launcher-0.6.1.cosmicupdate",
+ "sha256": "14845587c9cee2809f5ed254d9733aa184805df103028a322195acb3885e1f3f"
 }
