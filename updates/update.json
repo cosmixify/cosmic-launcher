@@ -1,7 +1,7 @@
 {
- "version": "0.12.1",
+ "version": "0.12.2",
  "minShell": "0.3.0",
- "notes": "The website is online: playcosmic.pages.dev. Buy a key right from the launcher. New admin page with sales, players and keys in one place, and everything about each buyer. Keys from the website lock to one PC, and a revoked key stops working within minutes.",
- "file": "Cosmic-Launcher-0.12.1.cosmicupdate",
- "sha256": "829f6e0b6021201aacb604cd734b7c12fa27a6a9ee42376459e2e1098dcb4d63"
+ "notes": "Fixed: the launcher no longer freezes when you open Admin, Website while the sales are still loading.",
+ "file": "Cosmic-Launcher-0.12.2.cosmicupdate",
+ "sha256": "84a2af1ec61ea4348855b792b997a9a8bb8e074258f53b4e655cd8a297df5767"
 }
