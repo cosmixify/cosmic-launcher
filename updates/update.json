@@ -1,7 +1,7 @@
 {
- "version": "0.12.0",
+ "version": "0.12.1",
  "minShell": "0.3.0",
- "notes": "New admin page: sales, players and keys in one place, with everything about each buyer. Keys from the website lock to one PC, and a revoked key stops working within minutes. Made ready for the new website.",
- "file": "Cosmic-Launcher-0.12.0.cosmicupdate",
- "sha256": "65d45b3bd643fcfded9e3a09766bcace4cc7f75b2fe8ba43a97069bdc5306d59"
+ "notes": "The website is online: playcosmic.pages.dev. Buy a key right from the launcher. New admin page with sales, players and keys in one place, and everything about each buyer. Keys from the website lock to one PC, and a revoked key stops working within minutes.",
+ "file": "Cosmic-Launcher-0.12.1.cosmicupdate",
+ "sha256": "829f6e0b6021201aacb604cd734b7c12fa27a6a9ee42376459e2e1098dcb4d63"
 }
