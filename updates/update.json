@@ -1,7 +1,7 @@
 {
- "version": "0.11.0",
+ "version": "0.12.0",
  "minShell": "0.3.0",
- "notes": "El Silbón throws the cage at you and you can move inside it, and gifts sent meanwhile start right after. Up 50 is its own gift with a flight above the clouds. A completely new Instant reset. Tureco makes El Silbón run away and stays at your side. New ending: throw your lantern, he burns, and you run out to the beach with Tureco and a list of every hero and villain. Saves are never kept. No more combos.",
- "file": "Cosmic-Launcher-0.11.0.cosmicupdate",
- "sha256": "75a4e64b2ca5b599fdeaaaebcaecd20790762e4a8f0bbe0e3a282159c3919c63"
+ "notes": "New admin page: sales, players and keys in one place, with everything about each buyer. Keys from the website lock to one PC, and a revoked key stops working within minutes. Made ready for the new website.",
+ "file": "Cosmic-Launcher-0.12.0.cosmicupdate",
+ "sha256": "65d45b3bd643fcfded9e3a09766bcace4cc7f75b2fe8ba43a97069bdc5306d59"
 }
