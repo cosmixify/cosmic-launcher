@@ -1,7 +1,7 @@
 {
- "version": "0.12.2",
+ "version": "0.12.3",
  "minShell": "0.3.0",
- "notes": "Fixed: the launcher no longer freezes when you open Admin, Website while the sales are still loading.",
- "file": "Cosmic-Launcher-0.12.2.cosmicupdate",
- "sha256": "84a2af1ec61ea4348855b792b997a9a8bb8e074258f53b4e655cd8a297df5767"
+ "notes": "Admin: make a batch of keys for itch.io with one click, and see how many are in use. Fixed: the launcher no longer freezes when you open Admin, Website while the sales are still loading.",
+ "file": "Cosmic-Launcher-0.12.3.cosmicupdate",
+ "sha256": "15e1816706ec2c93b4f5d4e6a32e23fa93e63d8a50489aacc1dc0185fc10ec44"
 }
