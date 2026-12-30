@@ -1,7 +1,7 @@
 {
  "version": "0.12.4",
  "minShell": "0.3.0",
- "notes": "Your itch.io sales, earnings, views and downloads now show under Admin. Pages no longer go blank in a small window.",
+ "notes": "Fixed: some pages went blank when the window was small. Admin: sales, earnings, views and downloads now come from itch.io.",
  "file": "Cosmic-Launcher-0.12.4.cosmicupdate",
- "sha256": "ac3c451c77fdda55956431a3280e4c167fd336857a0b6da4721c24406af00fd4"
+ "sha256": "bc0e8bc3a6e015d0028c8a97c7586b00463409513934bb529e719245299fb664"
 }
