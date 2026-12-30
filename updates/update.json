@@ -1,7 +1,7 @@
 {
- "version": "0.9.1",
+ "version": "0.10.0",
  "minShell": "0.3.0",
- "notes": "Smaller pause menu. Punches never turn your view. One jumpscare instead of two. Levels 41 to 50 are on water, with El Silbon at the sides. A much longer Level 50 through six places, and a new ending.",
- "file": "Cosmic-Launcher-0.9.1.cosmicupdate",
- "sha256": "f8aa74f4ef143ba8c25759e8cd95cb076681b8936b362d469eac5bdab370f60e"
+ "notes": "Jail. Click a gift in the pause menu and it goes off. Lever gates, timed bridges, launch plates, iron doors and spike boards. New level change, and his trail in the water is fixed.",
+ "file": "Cosmic-Launcher-0.10.0.cosmicupdate",
+ "sha256": "faf1011a487f94be52edd2015a49dda46820682470940b774ff67c86a3b63c3a"
 }
