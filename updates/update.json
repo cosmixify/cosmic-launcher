@@ -1,7 +1,7 @@
 {
- "version": "0.13.0",
+ "version": "0.13.1",
  "minShell": "0.3.0",
- "notes": "The button to buy a key now shows today's price. Admin: a new Store tab where you change your itch.io page and make private discount links.",
- "file": "Cosmic-Launcher-0.13.0.cosmicupdate",
- "sha256": "266976edfbb4e9991dc68fa7c60f42b917978919b329012aafbd24ccbaae9872"
+ "notes": "Fixed: punches stayed off for good after a gift turned them off. They are on again, and a gift only turns them off until you close the game. Fixed: pillars going through the stairs.",
+ "file": "Cosmic-Launcher-0.13.1.cosmicupdate",
+ "sha256": "f12635acb964ad9bf1ed3528ad0fa8c80999173dbef0503f15f1daf337c85424"
 }
