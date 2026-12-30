@@ -1,7 +1,7 @@
 {
- "version": "0.12.4",
+ "version": "0.13.0",
  "minShell": "0.3.0",
- "notes": "Fixed: some pages went blank when the window was small. Admin: sales, earnings, views and downloads now come from itch.io.",
- "file": "Cosmic-Launcher-0.12.4.cosmicupdate",
- "sha256": "bc0e8bc3a6e015d0028c8a97c7586b00463409513934bb529e719245299fb664"
+ "notes": "The button to buy a key now shows today's price. Admin: a new Store tab where you change your itch.io page and make private discount links.",
+ "file": "Cosmic-Launcher-0.13.0.cosmicupdate",
+ "sha256": "266976edfbb4e9991dc68fa7c60f42b917978919b329012aafbd24ccbaae9872"
 }
