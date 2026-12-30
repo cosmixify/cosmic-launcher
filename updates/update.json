@@ -1,7 +1,7 @@
 {
- "version": "0.9.0",
+ "version": "0.9.1",
  "minShell": "0.3.0",
- "notes": "New launcher look with profile, locker, match history and tutorial. New gift action: Instant reset. Punches throw you into the sky. Gift signs are gone from the screen. On the tower El Silbón stands on the boards, and he scares you once.",
- "file": "Cosmic-Launcher-0.9.0.cosmicupdate",
- "sha256": "68873b56d7fbc59213381d48fcafb35c0a58d98576fe1582038b9936a89ef08b"
+ "notes": "Smaller pause menu. Punches never turn your view. One jumpscare instead of two. Levels 41 to 50 are on water, with El Silbon at the sides. A much longer Level 50 through six places, and a new ending.",
+ "file": "Cosmic-Launcher-0.9.1.cosmicupdate",
+ "sha256": "f8aa74f4ef143ba8c25759e8cd95cb076681b8936b362d469eac5bdab370f60e"
 }
