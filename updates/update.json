@@ -1,7 +1,7 @@
 {
- "version": "0.21.1",
+ "version": "0.22.0",
  "minShell": "0.3.0",
- "notes": "Plane Escape: the bright white glare on rain, lasers and lightning is gone, and everything glows less.",
- "file": "Cosmic-Launcher-0.21.1.cosmicupdate",
- "sha256": "02cbd08c6a2aeb7f86396d9e4bbf23573ed3dec65f7ff1518685e8fdd7dee741"
+ "notes": "Plane Escape is a new game: you sit in the cockpit and fly from New York to Tokyo. Take off, fly between skyscrapers, tornadoes, canyons and lava, and land in Tokyo. Zeus comes down and holds the plane until somebody saves it. Big chat vote, wheel in the middle, move every piece of the screen, test gifts with prices. The white glare is gone.",
+ "file": "Cosmic-Launcher-0.22.0.cosmicupdate",
+ "sha256": "234dd8a9fcaf7a9c78dc8037de9fb6462109c590672fe474f71652f66f181519"
 }
