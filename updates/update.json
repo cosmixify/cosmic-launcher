@@ -1,7 +1,7 @@
 {
- "version": "0.15.0",
+ "version": "0.16.0",
  "minShell": "0.3.0",
- "notes": "Big Thirst got a big overhaul. All tools drink 1000 times faster, and there are ten of them now, from a plastic straw to a vortex cannon. Only a viewer's gift can change your tool. The display on top is small and clean, with the bladder right under the water. Every gift lands at once, and a save takes the last big one back. You can no longer drink through boards or while you look away.",
- "file": "Cosmic-Launcher-0.15.0.cosmicupdate",
- "sha256": "7491d752748d485c5ebd1745be93d5e4c8d660173d360104d0bc67765d35550a"
+ "notes": "Big Thirst: every gift now does something you can see. Remove 200M sends Tiny out of a plane, Add 200M wakes the Sea King, Add 20M calls the Megalodon, Reset to 1M opens a giant whirlpool, and Jail brings Officer Fin. Resets have their 60 second timer back: a giant tap comes down, and a save plugs it. There is a new ending with a board of your heroes and villains, and a new Esc menu like the one in El Silbón. The tools are slower and better balanced, one press of space is one jump, the gift list at the side is hidden, and the overview shows Big Thirst's own numbers.",
+ "file": "Cosmic-Launcher-0.16.0.cosmicupdate",
+ "sha256": "fb2457194392c598b625dba42898ba091099acc3da06ad58f610987cd94f2c48"
 }
