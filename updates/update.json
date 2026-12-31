@@ -1,7 +1,7 @@
 {
- "version": "0.18.1",
+ "version": "0.18.2",
  "minShell": "0.3.0",
- "notes": "Big Thirst: all voices made new and clear, the player says nothing now, and there is a switch and a volume for the tool sound (M in the game). It is a lot quieter from the start.",
- "file": "Cosmic-Launcher-0.18.1.cosmicupdate",
- "sha256": "2668b1e5417ea6239c70d744c77408973383178e49b0d137331486a5ce9ea7b0"
+ "notes": "Big Thirst: smaller display everywhere (counter, reset sign, gift card, wheel, words). The Sea King only laughs now, with a real laugh, and the alien and the big guy do not talk any more. The display size slider works in the wide picture too.",
+ "file": "Cosmic-Launcher-0.18.2.cosmicupdate",
+ "sha256": "a0ed7c85e70df3e88b8f6513b412ba46e30606c0b72e878d3041ccd2cf66f2b2"
 }
