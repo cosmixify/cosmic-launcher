@@ -1,7 +1,7 @@
 {
- "version": "0.14.1",
+ "version": "0.15.0",
  "minShell": "0.3.0",
- "notes": "New game: Big Thirst. Drink 100 million gallons through a straw while your viewers refill the sea with tidal waves, coffee and the Kraken. It has its own key. New on Home: pick a game and the whole launcher changes with it. El Silbón: Level 50 now ends at the bell, there is no tower to climb any more, and the launcher turned blood red. Admin: sales, store, players and keys are separate for each game now.",
- "file": "Cosmic-Launcher-0.14.1.cosmicupdate",
- "sha256": "81651b36b49d73d062b6d8c54694aeb04ecc1240a950ee9037e9a88e0e84932e"
+ "notes": "Big Thirst got a big overhaul. All tools drink 1000 times faster, and there are ten of them now, from a plastic straw to a vortex cannon. Only a viewer's gift can change your tool. The display on top is small and clean, with the bladder right under the water. Every gift lands at once, and a save takes the last big one back. You can no longer drink through boards or while you look away.",
+ "file": "Cosmic-Launcher-0.15.0.cosmicupdate",
+ "sha256": "7491d752748d485c5ebd1745be93d5e4c8d660173d360104d0bc67765d35550a"
 }
