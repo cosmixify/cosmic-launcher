@@ -1,7 +1,7 @@
 {
- "version": "0.18.3",
+ "version": "0.19.0",
  "minShell": "0.3.0",
- "notes": "Big Thirst: a new cartoon player instead of the creepy one. The tool gift is really random now. Jail has no film and no sound any more, he is just in jail. The alien does not burp.",
- "file": "Cosmic-Launcher-0.18.3.cosmicupdate",
- "sha256": "0b832764e7093566200fef573f68bf60fdbdbf67f727e7f3ffb4cd0891f2d63d"
+ "notes": "The launcher is ready for its third game. Nothing changes in El Silbón and Big Thirst.",
+ "file": "Cosmic-Launcher-0.19.0.cosmicupdate",
+ "sha256": "7edc53cee8abc81621da4ac08db8958494b7b1aa0771fdbd51cb524dd53f2016"
 }
