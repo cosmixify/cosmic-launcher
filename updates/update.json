@@ -1,7 +1,7 @@
 {
- "version": "0.17.0",
+ "version": "0.18.0",
  "minShell": "0.3.0",
- "notes": "Big Thirst: brand new Tiny and Sea King, new animations for Remove 200M, Add 200M, Remove 5M, Add 5M and Change tool, and the name of the sender at the top for every add and remove.",
- "file": "Cosmic-Launcher-0.17.0.cosmicupdate",
- "sha256": "0d30a13aea0b85e0f24c6b4360a5d38909801e84488be0fce2420408249f034d"
+ "notes": "Big Thirst: a reset wakes the Sea King. He grabs you and holds you until somebody sends the save gift, then he runs away. A whole new summer look with bouncy balls, and the wheel is a sliding strip now. Remove 5M and Add 5M have their own films: a thirsty alien and a giant water balloon. New Officer Fin, Kraken, shark and player, a tool shack, voices, and every gift shows who sent it.",
+ "file": "Cosmic-Launcher-0.18.0.cosmicupdate",
+ "sha256": "1d88f81603d64022aaf6a277413edcfd35429fb72009616351f7a5392ce9e90f"
 }
