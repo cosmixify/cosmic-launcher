@@ -1,7 +1,7 @@
 {
- "version": "0.14.0",
+ "version": "0.14.1",
  "minShell": "0.3.0",
- "notes": "New game: Big Thirst. Drink 100 million gallons through a straw while your viewers refill the sea with tidal waves, coffee and the Kraken. It has its own key. New on Home: pick a game and the whole launcher changes with it. El Silbón: Level 50 now ends at the bell, there is no tower to climb any more. Admin: sales, store, players and keys are separate for each game now.",
- "file": "Cosmic-Launcher-0.14.0.cosmicupdate",
- "sha256": "e829e28b537a4dc6d62bffdfb806cea457484f078f4326266172377ec7e7234c"
+ "notes": "New game: Big Thirst. Drink 100 million gallons through a straw while your viewers refill the sea with tidal waves, coffee and the Kraken. It has its own key. New on Home: pick a game and the whole launcher changes with it. El Silbón: Level 50 now ends at the bell, there is no tower to climb any more, and the launcher turned blood red. Admin: sales, store, players and keys are separate for each game now.",
+ "file": "Cosmic-Launcher-0.14.1.cosmicupdate",
+ "sha256": "81651b36b49d73d062b6d8c54694aeb04ecc1240a950ee9037e9a88e0e84932e"
 }
