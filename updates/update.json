@@ -1,7 +1,7 @@
 {
- "version": "0.20.0",
+ "version": "0.21.0",
  "minShell": "0.3.0",
- "notes": "Plane Escape can fly: 50 levels through canyons, wind farms, thunderstorms, laser tunnels and falling bridges, with a new cockpit screen. Only you see it until the viewer events are in.",
- "file": "Cosmic-Launcher-0.20.0.cosmicupdate",
- "sha256": "5207b84047d1deaaeae48ae3119e168b4c69a71f6ce192a5d5e1f116ec7fe997"
+ "notes": "Plane Escape, part 3 (only you see this game for now): crash the plane and the golden rescue helicopter, tied hands, chat votes that rip parts off, the sky nuke, the black hole and the full wheel. New Gifts and Wheel pages for it in the launcher. The update itself is smaller.",
+ "file": "Cosmic-Launcher-0.21.0.cosmicupdate",
+ "sha256": "39d561547657a46a3c05bf61dcf09fa30fc6c03cc3413cd5752c0b98ee8923be"
 }
