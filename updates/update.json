@@ -1,7 +1,7 @@
 {
- "version": "0.21.0",
+ "version": "0.21.1",
  "minShell": "0.3.0",
- "notes": "Plane Escape, part 3 (only you see this game for now): crash the plane and the golden rescue helicopter, tied hands, chat votes that rip parts off, the sky nuke, the black hole and the full wheel. New Gifts and Wheel pages for it in the launcher. The update itself is smaller.",
- "file": "Cosmic-Launcher-0.21.0.cosmicupdate",
- "sha256": "39d561547657a46a3c05bf61dcf09fa30fc6c03cc3413cd5752c0b98ee8923be"
+ "notes": "Plane Escape: the bright white glare on rain, lasers and lightning is gone, and everything glows less.",
+ "file": "Cosmic-Launcher-0.21.1.cosmicupdate",
+ "sha256": "02cbd08c6a2aeb7f86396d9e4bbf23573ed3dec65f7ff1518685e8fdd7dee741"
 }
