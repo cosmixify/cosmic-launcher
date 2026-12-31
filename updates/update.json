@@ -1,7 +1,7 @@
 {
- "version": "0.18.0",
+ "version": "0.18.1",
  "minShell": "0.3.0",
- "notes": "Big Thirst: a reset wakes the Sea King. He grabs you and holds you until somebody sends the save gift, then he runs away. A whole new summer look with bouncy balls, and the wheel is a sliding strip now. Remove 5M and Add 5M have their own films: a thirsty alien and a giant water balloon. New Officer Fin, Kraken, shark and player, a tool shack, voices, and every gift shows who sent it.",
- "file": "Cosmic-Launcher-0.18.0.cosmicupdate",
- "sha256": "1d88f81603d64022aaf6a277413edcfd35429fb72009616351f7a5392ce9e90f"
+ "notes": "Big Thirst: all voices made new and clear, the player says nothing now, and there is a switch and a volume for the tool sound (M in the game). It is a lot quieter from the start.",
+ "file": "Cosmic-Launcher-0.18.1.cosmicupdate",
+ "sha256": "2668b1e5417ea6239c70d744c77408973383178e49b0d137331486a5ce9ea7b0"
 }
