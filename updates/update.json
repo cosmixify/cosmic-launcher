@@ -1,7 +1,7 @@
 {
- "version": "0.16.1",
+ "version": "0.17.0",
  "minShell": "0.3.0",
- "notes": "The reset to 100M shows a bigger countdown, and a save only works while it runs. Pick how long it waits on the Gifts page, or type any number of seconds.",
- "file": "Cosmic-Launcher-0.16.1.cosmicupdate",
- "sha256": "aa4bc0a007a3c5b35d27c4713395c8bf0a0e91d822456e26fdc1442e6456fe59"
+ "notes": "Big Thirst: brand new Tiny and Sea King, new animations for Remove 200M, Add 200M, Remove 5M, Add 5M and Change tool, and the name of the sender at the top for every add and remove.",
+ "file": "Cosmic-Launcher-0.17.0.cosmicupdate",
+ "sha256": "0d30a13aea0b85e0f24c6b4360a5d38909801e84488be0fce2420408249f034d"
 }
