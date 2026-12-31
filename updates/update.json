@@ -1,7 +1,7 @@
 {
- "version": "0.19.1",
+ "version": "0.20.0",
  "minShell": "0.3.0",
- "notes": "Big Thirst: the tool gift opens a whole new tool vault under the sea, and the thirsty alien now takes him to a pool on the moon. Check for updates finds a new version right away.",
- "file": "Cosmic-Launcher-0.19.1.cosmicupdate",
- "sha256": "a791d4c91e293457135ca80662fab774dd2fa55f0d505127e732fa29f2e15635"
+ "notes": "Plane Escape can fly: 50 levels through canyons, wind farms, thunderstorms, laser tunnels and falling bridges, with a new cockpit screen. Only you see it until the viewer events are in.",
+ "file": "Cosmic-Launcher-0.20.0.cosmicupdate",
+ "sha256": "5207b84047d1deaaeae48ae3119e168b4c69a71f6ce192a5d5e1f116ec7fe997"
 }
