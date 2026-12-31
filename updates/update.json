@@ -1,7 +1,7 @@
 {
- "version": "0.19.0",
+ "version": "0.19.1",
  "minShell": "0.3.0",
- "notes": "The launcher is ready for its third game. Nothing changes in El Silbón and Big Thirst.",
- "file": "Cosmic-Launcher-0.19.0.cosmicupdate",
- "sha256": "7edc53cee8abc81621da4ac08db8958494b7b1aa0771fdbd51cb524dd53f2016"
+ "notes": "Big Thirst: the tool gift opens a whole new tool vault under the sea, and the thirsty alien now takes him to a pool on the moon. Check for updates finds a new version right away.",
+ "file": "Cosmic-Launcher-0.19.1.cosmicupdate",
+ "sha256": "a791d4c91e293457135ca80662fab774dd2fa55f0d505127e732fa29f2e15635"
 }
