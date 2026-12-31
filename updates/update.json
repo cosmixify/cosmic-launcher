@@ -1,7 +1,7 @@
 {
- "version": "0.16.0",
+ "version": "0.16.1",
  "minShell": "0.3.0",
- "notes": "Big Thirst: every gift now does something you can see. Remove 200M sends Tiny out of a plane, Add 200M wakes the Sea King, Add 20M calls the Megalodon, Reset to 1M opens a giant whirlpool, and Jail brings Officer Fin. Resets have their 60 second timer back: a giant tap comes down, and a save plugs it. There is a new ending with a board of your heroes and villains, and a new Esc menu like the one in El Silbón. The tools are slower and better balanced, one press of space is one jump, the gift list at the side is hidden, and the overview shows Big Thirst's own numbers.",
- "file": "Cosmic-Launcher-0.16.0.cosmicupdate",
- "sha256": "fb2457194392c598b625dba42898ba091099acc3da06ad58f610987cd94f2c48"
+ "notes": "The reset to 100M shows a bigger countdown, and a save only works while it runs. Pick how long it waits on the Gifts page, or type any number of seconds.",
+ "file": "Cosmic-Launcher-0.16.1.cosmicupdate",
+ "sha256": "aa4bc0a007a3c5b35d27c4713395c8bf0a0e91d822456e26fdc1442e6456fe59"
 }
