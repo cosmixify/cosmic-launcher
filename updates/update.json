@@ -1,7 +1,7 @@
 {
- "version": "0.18.2",
+ "version": "0.18.3",
  "minShell": "0.3.0",
- "notes": "Big Thirst: smaller display everywhere (counter, reset sign, gift card, wheel, words). The Sea King only laughs now, with a real laugh, and the alien and the big guy do not talk any more. The display size slider works in the wide picture too.",
- "file": "Cosmic-Launcher-0.18.2.cosmicupdate",
- "sha256": "a0ed7c85e70df3e88b8f6513b412ba46e30606c0b72e878d3041ccd2cf66f2b2"
+ "notes": "Big Thirst: a new cartoon player instead of the creepy one. The tool gift is really random now. Jail has no film and no sound any more, he is just in jail. The alien does not burp.",
+ "file": "Cosmic-Launcher-0.18.3.cosmicupdate",
+ "sha256": "0b832764e7093566200fef573f68bf60fdbdbf67f727e7f3ffb4cd0891f2d63d"
 }
